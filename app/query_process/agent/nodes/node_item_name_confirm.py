@@ -235,13 +235,9 @@ def step_6_deal_state(state, final_result, rewritten_query):
         # 名字、xxxx
         option_name_str = "、".join(options_item_name_list)
         state["answer"] = f"您是想问以下哪个产品：{option_name_str}？请明确一下型号。"
-        state['item_names'] = []
-        state['rewritten_query'] = rewritten_query
         return
     # 3. 可选都没有,无法确定无法可选,给与提示,明确即可
     state["answer"] = "抱歉，未找到相关产品，请提供准确型号以便我为您查询。"
-    state['item_names'] = []
-    state['rewritten_query'] = rewritten_query
 
 
 @step_log("step_7_save_user_chat_message")

@@ -134,6 +134,7 @@ def step_4_chunk_topk(chunk_list_score_sorted):
     topk = max_topk  # 理想获取最大的值
     if topk > min_topk:
         # 这有待优化! 有可能最后一个越界!
+        #   [1-1 = 0 , 5 -1 = 4 ) => 0 1 2 3
         for index in range(min_topk - 1, max_topk - 1):
             # [ 0 , 1 ,2]
             score_1 = chunk_list_score_sorted[index].get("score", 0.0)

@@ -80,3 +80,6 @@
            4.6  返回
 
 3. 今日目标
+   1. rrf_node [两路获取数据 (向量查询) , 两路数据进行融合 rrf + weight ]  同源数据如何融合(rrf)
+   2. reranker模型的使用 (下载,工具类加载,排序方法,注意事项: 序列大小) score_list = reranker.compute_score(question_paris,normalize=True)
+   3. 放断崖算法 -> 两个两个比较! 算分差和分差比! 注意: mintopk  topk  maxtopk
